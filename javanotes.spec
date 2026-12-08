@@ -27,7 +27,7 @@ preface for links.
 This is the html version, start with index.html in the main directory.
 
 %prep
-%setup -q -n %{name}%{version}
+%setup -q -n %{name}5
 
 %build
 # empty but exists to keep rpmlint happy
